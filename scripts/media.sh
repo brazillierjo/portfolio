@@ -24,8 +24,8 @@ cp "$P/shelltown/site/media/meeting-en@2x.webp" "$A/shelltown/meeting.webp"
 cp "$P/shelltown/site/media/app-icon.png" "$A/shelltown/icon.png"
 
 # Mio : captures de l'app 3.8, icône, et un Reel produit par mio-studio
-for s in today talk quiz lesson; do cp "$P/mio/website/public/mobile_screenshots/$s-3-8.png" "$A/mio/$s.png"; done
-cp "$P/mio/mio/assets/app-icons/classic-1024.png" "$A/mio/icon.png"
+for s in today talk quiz lesson; do cp "$P/miotutor/mio/website/public/mobile_screenshots/$s-3-8.png" "$A/mio/$s.png"; done
+cp "$P/miotutor/mio/mio/assets/app-icons/classic-1024.png" "$A/mio/icon.png"
 # Boucle de 10 s tirée du Reel « Come on! » (W47, @miotutor.en), fondu de raccord pour une boucle sans saut
 REEL="$HOME/Desktop/Mio W47-W48/en/W47/01-lun-come-on.mp4"
 if [ -f "$REEL" ]; then

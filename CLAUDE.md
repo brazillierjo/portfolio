@@ -23,7 +23,7 @@ Quatre versions : `/` (fr), `/ch/` (français de Suisse romande), `/en/`, `/it/`
 
 ## Direction artistique
 
-Reprise de la DA de Mio (« Archipel d'aventures », voir `../mio/DESIGN.md`) :
+Reprise de la DA de Mio (« Archipel d'aventures », voir `../miotutor/mio/DESIGN.md`) :
 - Page gris clair `#f5f6f8`, feuilles blanches (`.sheet`) cerclées d'un liseré et posées sur une ombre douce.
   Ombres plutôt que bordures ; captures avec un contour à 10 % (`.edge`).
 - Un seul accent : le vert de l'ambiance « isles » (`#18a256`, bord `#138245`). Chaque projet garde

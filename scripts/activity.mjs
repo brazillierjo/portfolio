@@ -8,11 +8,11 @@ import { join } from "node:path";
 
 const ROOT = join(homedir(), "Documents/Development");
 const REPOS = [
-  "Perso/mio",
+  "Perso/miotutor/mio",
   "Perso/shelltown",
   "Perso/fastflix",
-  "Perso/mio-studio",
-  "Perso/admin",
+  "Perso/miotutor/mio-studio",
+  "Perso/miotutor/admin",
   "Perso/portfolio",
   "Pro/Swipelink",
   "Pro/swipelink-smartlink",
